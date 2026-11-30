@@ -16,18 +16,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Mon, 30 Nov 2026 18:11:59 +0800</lastBuildDate>
-    <item>
-      <title>節目預告：酷馬和春嬌每日AI新聞Podcast</title>
-      <description>酷馬和春嬌跟大家打招呼！每天早上 8 點，10 分鐘聽完 8 則最重要的 AI 新聞。</description>
-      <itunes:summary>酷馬和春嬌跟大家打招呼！每天早上 8 點，10 分鐘聽完 8 則最重要的 AI 新聞。</itunes:summary>
-      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-11-30.mp3" length="212973" type="audio/mpeg"/>
-      <guid isPermaLink="false">kuma-chunjiao-ai-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 07:50:00 +0800</pubDate>
-      <itunes:duration>00:00:27</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 18:18:26 +0800</lastBuildDate>
     <item>
       <title>11/30 AI新聞｜NVIDIA Alpamayo 2 Edge</title>
       <description>酷馬和春嬌帶你聽 11/30（週一）最重要的 8 則 AI 新聞。
@@ -56,6 +45,17 @@
       <guid isPermaLink="false">kuma-chunjiao-ai-2026-11-30-news</guid>
       <pubDate>Mon, 30 Nov 2026 07:55:00 +0800</pubDate>
       <itunes:duration>00:10:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>節目預告：酷馬和春嬌每日AI新聞Podcast</title>
+      <description>酷馬和春嬌跟大家打招呼！每天早上 8 點，10 分鐘聽完 8 則最重要的 AI 新聞。</description>
+      <itunes:summary>酷馬和春嬌跟大家打招呼！每天早上 8 點，10 分鐘聽完 8 則最重要的 AI 新聞。</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-11-29-trailer.mp3" length="210861" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-11-29-trailer</guid>
+      <pubDate>Sun, 29 Nov 2026 07:55:00 +0800</pubDate>
+      <itunes:duration>00:00:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
