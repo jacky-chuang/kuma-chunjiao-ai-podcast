@@ -37,7 +37,7 @@ if keep is not None:
 
 items = []
 for date, mp3, _, m in eps:
-    pub = datetime.strptime(date, "%Y-%m-%d").replace(hour=7, minute=50, tzinfo=TPE)
+    pub = datetime.strptime(date[:10], "%Y-%m-%d").replace(hour=7, minute=50 if len(date) == 10 else 55, tzinfo=TPE)
     url = f"{BASE}episodes/{date}.mp3"
     d = int(m.get("duration", 0))
     items.append(f"""    <item>

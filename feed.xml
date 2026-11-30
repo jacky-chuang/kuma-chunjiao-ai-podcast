@@ -16,7 +16,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Mon, 30 Nov 2026 18:11:45 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:11:59 +0800</lastBuildDate>
+    <item>
+      <title>節目預告：酷馬和春嬌每日AI新聞Podcast</title>
+      <description>酷馬和春嬌跟大家打招呼！每天早上 8 點，10 分鐘聽完 8 則最重要的 AI 新聞。</description>
+      <itunes:summary>酷馬和春嬌跟大家打招呼！每天早上 8 點，10 分鐘聽完 8 則最重要的 AI 新聞。</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-11-30.mp3" length="212973" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:00:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>11/30 AI新聞｜NVIDIA Alpamayo 2 Edge</title>
       <description>酷馬和春嬌帶你聽 11/30（週一）最重要的 8 則 AI 新聞。
@@ -41,9 +52,9 @@
 6. Embodied AI 的 AIR：輪式腱繩驅動工廠人形機器人，約一個月學會獨立作業
 7. Anthropic 否認 Claude 故意破壞工作，說明 Fable 5 初期的調整
 8. 馬斯克：Google 想跟 SpaceX 租更多算力</itunes:summary>
-      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-11-30.mp3" length="4870701" type="audio/mpeg"/>
-      <guid isPermaLink="false">kuma-chunjiao-ai-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 07:50:00 +0800</pubDate>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-11-30-news.mp3" length="4870701" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-11-30-news</guid>
+      <pubDate>Mon, 30 Nov 2026 07:55:00 +0800</pubDate>
       <itunes:duration>00:10:09</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
