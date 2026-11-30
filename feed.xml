@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>酷馬和春嬌每日AI新聞Podcast</title>
+    <link>https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/</link>
+    <atom:link href="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-tw</language>
+    <description>每天早上 8 點，由兩隻狗主持人酷馬和春嬌，用 10 分鐘帶你聽完 8 則最重要的 AI 新聞。沉穩的酷馬講重點和技術細節，嘴很利的春嬌負責提問和吐槽。特別關注 AI 晶片、edge AI、機器人與開源模型。</description>
+    <itunes:summary>每天早上 8 點，由兩隻狗主持人酷馬和春嬌，用 10 分鐘帶你聽完 8 則最重要的 AI 新聞。沉穩的酷馬講重點和技術細節，嘴很利的春嬌負責提問和吐槽。特別關注 AI 晶片、edge AI、機器人與開源模型。</itunes:summary>
+    <itunes:author>Jacky Chuang</itunes:author>
+    <itunes:owner><itunes:name>Jacky Chuang</itunes:name><itunes:email>jacky_19720830@hotmail.com</itunes:email></itunes:owner>
+    <itunes:image href="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/cover.jpg"/>
+    <image><url>https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/cover.jpg</url><title>酷馬和春嬌每日AI新聞Podcast</title><link>https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/</link></image>
+    <itunes:category text="Technology"/>
+    <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <podcast:locked>no</podcast:locked>
+    <lastBuildDate>Mon, 30 Nov 2026 16:37:04 +0800</lastBuildDate>
+    <item>
+      <title>節目預告：酷馬和春嬌每日AI新聞Podcast</title>
+      <description>酷馬和春嬌跟大家打招呼！每天早上 8 點，10 分鐘聽完 8 則最重要的 AI 新聞。</description>
+      <itunes:summary>酷馬和春嬌跟大家打招呼！每天早上 8 點，10 分鐘聽完 8 則最重要的 AI 新聞。</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-11-30.mp3" length="212973" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:00:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
