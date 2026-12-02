@@ -50,6 +50,15 @@ OVERRIDE = {
     'neocloud': 'N IY1 OW0 K L AW2 D',
     'amodei': 'AA0 M OW1 D EY0',
     'coatue': 'K OW1 T UW0 EY2',
+    'antigravity': 'AE2 N T IY0 G R AE1 V IH0 T IY0',
+    'cellgemma': 'S EH1 L JH EH1 M AH0',
+    'deepswe': 'D IY1 P S W IY1',
+    'codex': 'K OW1 D EH2 K S',
+    'kiro': 'K IY1 R OW0',
+    'mirai': 'M IH0 R AY1',
+    'hetzner': 'HH EH1 T S N ER0',
+    'jony': 'JH OW1 N IY0',
+    'ive': 'AY1 V',
 }
 
 SPELL = {'gguf', 'soc', 'cpp', 'npu', 'gpu', 'llm', 'vlm', 'vla', 'sdk', 'bsp'}  # always spell out
