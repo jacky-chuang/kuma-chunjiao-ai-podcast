@@ -8,6 +8,10 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'cloudflare': 'K L AW1 D F L EH2 R',
+    'ayar': 'AY1 AA2 R',
+    'cowos': 'K OW1 W AA2 S',
+    'sglang': 'EH1 S JH IY1 L AE2 NG',
     'ai': 'EY2 AY1',  # read A.I. instead of the word "ai"
     'nvidia': 'EH0 N V IH1 D IY0 AH0',
     'alpamayo': 'AE2 L P AH0 M AY1 OW0',

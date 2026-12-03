@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Thu, 03 Dec 2026 09:23:47 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:48:43 +0800</lastBuildDate>
+    <item>
+      <title>12/4 AI新聞｜聯發科光學引擎完成投片</title>
+      <description>酷馬和春嬌帶你聽 12/4（週五）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. Ayar Labs 與 MediaTek 在 TSMC COUPE 平台的光學引擎完成 tape-out，聯發科同步洽談聯貸衝客製 AI 晶片
+2. TSMC CoWoS 路線圖：單一封裝 HBM 堆疊數 2029 年上看 24 顆
+3. NVIDIA 發表 Nemotron 4 開源模型家族，8B 的 Nemotron 3.5 Decision 12 月中推出
+4. Jensen Huang 赴美國國會作證，晶片走私疑雲與出口管制成焦點
+5. 中國公布人形機器人倫理規範草案，部分足式機器人 12/29 起出口需許可
+6. Serve Robotics 推出人群導航基礎模型，人工介入減少約三分之一
+7. Amazon 推出首個開放權重模型 Ergo，1.1 兆參數主打 agent 與寫程式
+8. Anthropic 用 AI 發現格密碼新演算法，NSA 與科技大廠加速後量子密碼遷移</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/4（週五）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. Ayar Labs 與 MediaTek 在 TSMC COUPE 平台的光學引擎完成 tape-out，聯發科同步洽談聯貸衝客製 AI 晶片
+2. TSMC CoWoS 路線圖：單一封裝 HBM 堆疊數 2029 年上看 24 顆
+3. NVIDIA 發表 Nemotron 4 開源模型家族，8B 的 Nemotron 3.5 Decision 12 月中推出
+4. Jensen Huang 赴美國國會作證，晶片走私疑雲與出口管制成焦點
+5. 中國公布人形機器人倫理規範草案，部分足式機器人 12/29 起出口需許可
+6. Serve Robotics 推出人群導航基礎模型，人工介入減少約三分之一
+7. Amazon 推出首個開放權重模型 Ergo，1.1 兆參數主打 agent 與寫程式
+8. Anthropic 用 AI 發現格密碼新演算法，NSA 與科技大廠加速後量子密碼遷移</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-04.mp3" length="5819373" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:12:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/3 AI新聞｜聯發科攜手台積電做光學引擎</title>
       <description>酷馬和春嬌帶你聽 12/3（週四）最重要的 8 則 AI 新聞，從手機上的小模型一路講到歐盟新法規。
