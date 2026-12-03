@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Wed, 02 Dec 2026 09:27:56 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:23:47 +0800</lastBuildDate>
+    <item>
+      <title>12/3 AI新聞｜聯發科攜手台積電做光學引擎</title>
+      <description>酷馬和春嬌帶你聽 12/3（週四）最重要的 8 則 AI 新聞，從手機上的小模型一路講到歐盟新法規。
+
+今天 8 則：
+1. Meta 發布 25 億參數的裝置端推理模型 MobileLLM-R2，工具呼叫表現亮眼，但只限非商業研究
+2. 聯發科與投資的光通訊新創合作，在台積電做三款光學引擎；另傳洽談 450 億元聯貸、客製 AI 晶片營收看漲
+3. NVIDIA 發表 Nemotron 4 開放模型家族與 OpenShell agent 沙盒執行環境
+4. Hugging Face 公布開源機器人數字：資料集近 10 萬、LeRobot 加入 world action model
+5. 亞馬遜開放權重大模型 Ergo，1.1 兆參數 MoE、每次啟動約 550 億
+6. 中國 AI 晶片生態：華為昇騰推論程式開源，晶片管制拖慢模型發布
+7. GPT-6.2 Cyber 打穿英國 AISI 網路攻防靶場；EDK II PXE 開機驅動爆 9.5 分 UEFI 漏洞
+8. 歐盟 AI 法案 12/2 新規上路：AI 產生內容要標示、禁止脫衣類 AI 應用</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/3（週四）最重要的 8 則 AI 新聞，從手機上的小模型一路講到歐盟新法規。
+
+今天 8 則：
+1. Meta 發布 25 億參數的裝置端推理模型 MobileLLM-R2，工具呼叫表現亮眼，但只限非商業研究
+2. 聯發科與投資的光通訊新創合作，在台積電做三款光學引擎；另傳洽談 450 億元聯貸、客製 AI 晶片營收看漲
+3. NVIDIA 發表 Nemotron 4 開放模型家族與 OpenShell agent 沙盒執行環境
+4. Hugging Face 公布開源機器人數字：資料集近 10 萬、LeRobot 加入 world action model
+5. 亞馬遜開放權重大模型 Ergo，1.1 兆參數 MoE、每次啟動約 550 億
+6. 中國 AI 晶片生態：華為昇騰推論程式開源，晶片管制拖慢模型發布
+7. GPT-6.2 Cyber 打穿英國 AISI 網路攻防靶場；EDK II PXE 開機驅動爆 9.5 分 UEFI 漏洞
+8. 歐盟 AI 法案 12/2 新規上路：AI 產生內容要標示、禁止脫衣類 AI 應用</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-03.mp3" length="5225133" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:10:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/2 AI新聞｜蘋果砍 Siri AI 額度 94%</title>
       <description>酷馬和春嬌帶你聽 12/2（週三）最重要的 8 則 AI 新聞。酷馬今天起換上新的低沉男聲！
