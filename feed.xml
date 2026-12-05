@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Sat, 05 Dec 2026 07:38:06 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:50:04 +0800</lastBuildDate>
+    <item>
+      <title>12/6 AI新聞｜Tesla 砍掉 AI4.5 晶片</title>
+      <description>酷馬和春嬌帶你聽 12/6（週日）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. Tesla 傳出取消車用 AI4.5 晶片，卡在 LPDDR5X 記憶體頻寬，AI5 改先給 Optimus
+2. 小鵬人形機器人 IRON 定價逾 30 萬人民幣，2027 年 1 月量產、目標毛利約五成
+3. OpenBMB 開源 MiniCPM5-15B-A2.5B，Apache 2.0，iOS 約 9GB 記憶體可跑
+4. MiniMax 發表 2.74 兆參數 M4，專為華為昇騰 950DT 設計，價格約 Kimi 三分之一
+5. NVIDIA 季報 10-Q 延遲，重新審查台灣出貨並揭露內控重大缺失
+6. 台積電亞利桑那第五期動土，再加碼 1000 億美元、總投資達 3650 億美元
+7. AWS 首度讓 Claude 跑進客戶自家資料中心，鎖定銀行與政府
+8. Anthropic 拒交未刪減 METR 報告給英國國會，委員會改要求保密提供</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/6（週日）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. Tesla 傳出取消車用 AI4.5 晶片，卡在 LPDDR5X 記憶體頻寬，AI5 改先給 Optimus
+2. 小鵬人形機器人 IRON 定價逾 30 萬人民幣，2027 年 1 月量產、目標毛利約五成
+3. OpenBMB 開源 MiniCPM5-15B-A2.5B，Apache 2.0，iOS 約 9GB 記憶體可跑
+4. MiniMax 發表 2.74 兆參數 M4，專為華為昇騰 950DT 設計，價格約 Kimi 三分之一
+5. NVIDIA 季報 10-Q 延遲，重新審查台灣出貨並揭露內控重大缺失
+6. 台積電亞利桑那第五期動土，再加碼 1000 億美元、總投資達 3650 億美元
+7. AWS 首度讓 Claude 跑進客戶自家資料中心，鎖定銀行與政府
+8. Anthropic 拒交未刪減 METR 報告給英國國會，委員會改要求保密提供</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-06.mp3" length="6693357" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:13:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/5 AI新聞｜機器人模型塞進8GB小板子</title>
       <description>酷馬和春嬌帶你聽 12/5（週六）最重要的 8 則 AI 新聞。
