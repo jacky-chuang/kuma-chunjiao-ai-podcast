@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Mon, 07 Dec 2026 07:34:40 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:44:06 +0800</lastBuildDate>
+    <item>
+      <title>12/8 AI新聞｜Qualcomm預告手機AI協處理器</title>
+      <description>酷馬和春嬌帶你聽 12/8（週二）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. Qualcomm 將在 MWC 2027 發表手機與平板用獨立 AI 協處理器，客戶盼 2028 年手機跑千億參數模型
+2. AMD 收購波蘭機器人模擬公司 Robotec.ai，擴大 physical AI 布局
+3. Spirit AI 開源機器人模型 Spirit v1.8，500 小時資料勝過舊版 5000 小時，未見任務零樣本成功率百分之40.4
+4. MediaTek 專利曝光：同一顆 AI 晶片結合 TSMC CoWoS-L 與 Intel EMIB 混合封裝
+5. Cohere 開源語音辨識 Transcribe 2 與裝置端 Nano 版，支援 14 種語言、Apache 2.0
+6. Kawasaki 長照機器人 Home LEO 在神戶照護機構實測，2028 財年商品化
+7. DeepSeek 稱曾用到 NVIDIA 與中國秘密協議涵蓋的技術，Vance 呼籲加強晶片出口管制
+8. 資料新創 DatologyAI 募資 1 億美元，估值 10 億美元</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/8（週二）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. Qualcomm 將在 MWC 2027 發表手機與平板用獨立 AI 協處理器，客戶盼 2028 年手機跑千億參數模型
+2. AMD 收購波蘭機器人模擬公司 Robotec.ai，擴大 physical AI 布局
+3. Spirit AI 開源機器人模型 Spirit v1.8，500 小時資料勝過舊版 5000 小時，未見任務零樣本成功率百分之40.4
+4. MediaTek 專利曝光：同一顆 AI 晶片結合 TSMC CoWoS-L 與 Intel EMIB 混合封裝
+5. Cohere 開源語音辨識 Transcribe 2 與裝置端 Nano 版，支援 14 種語言、Apache 2.0
+6. Kawasaki 長照機器人 Home LEO 在神戶照護機構實測，2028 財年商品化
+7. DeepSeek 稱曾用到 NVIDIA 與中國秘密協議涵蓋的技術，Vance 呼籲加強晶片出口管制
+8. 資料新創 DatologyAI 募資 1 億美元，估值 10 億美元</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-08.mp3" length="6473133" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:13:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/7 AI新聞｜中國人形機器人士兵亮相</title>
       <description>酷馬和春嬌帶你聽 12/7（週一）最重要的 8 則 AI 新聞。

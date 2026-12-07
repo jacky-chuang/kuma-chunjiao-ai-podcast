@@ -8,6 +8,7 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'rocm': 'R AA1 K EH1 M',
     'cloudflare': 'K L AW1 D F L EH2 R',
     'openbmb': 'OW1 P AH0 N B IY1 EH1 M B IY1',
     'ayar': 'AY1 AA2 R',
