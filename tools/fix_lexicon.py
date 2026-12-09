@@ -8,6 +8,12 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'iphone': 'AY1 F OW2 N',
+    'cvflow': 'S IY1 V IY1 F L OW2',
+    'flowdpg': 'F L OW1 D IY1 P IY1 JH IY1',
+    'iot': 'AY1 OW1 T IY1',
+    'litert': 'L AY1 T AA1 R T IY1',
+    'lerobot': 'L IY1 R OW1 B AA0 T',
     'khovanov': 'K OW1 V AH0 N AA0 V',
     'poincare': 'P W AE1 N K AA0 R EY1',
     'cerence': 'S EH1 R AH0 N S',

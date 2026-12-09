@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Wed, 09 Dec 2026 08:00:26 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:34:27 +0800</lastBuildDate>
+    <item>
+      <title>12/10 AI新聞｜聯發科混搭兩家封裝</title>
+      <description>酷馬和春嬌帶你聽 12/10（週四）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. MediaTek 專利曝光，同一顆 AI 晶片混搭 TSMC CoWoS-L 與 Intel EMIB 封裝
+2. 美國新規上路，TSMC 與 Samsung 暫停部分中國 4/5 奈米車用晶片專案
+3. OpenBMB 開源 MiniCPM5-15B-A2.5B，端側模型拿下 CMO 金牌等級
+4. Ambarella 攜手 Liquid AI 把 LFM3 放上邊緣晶片，Intel OpenVINO 2026.5 預覽 GGUF
+5. Skild AI 的 FlowDPG 讓雙臂機器人組裝 AirPods 成功率從 64% 拉到 92%
+6. Anthropic 禁止用 Claude 做密碼分析，後量子遷移該提早排程
+7. Hawley 提出 AI 資料中心暫停 1 年法案，共和黨首見
+8. Meta 推出低成本模型 Muse Ember 1.1，主打大模型規劃、小模型執行</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/10（週四）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. MediaTek 專利曝光，同一顆 AI 晶片混搭 TSMC CoWoS-L 與 Intel EMIB 封裝
+2. 美國新規上路，TSMC 與 Samsung 暫停部分中國 4/5 奈米車用晶片專案
+3. OpenBMB 開源 MiniCPM5-15B-A2.5B，端側模型拿下 CMO 金牌等級
+4. Ambarella 攜手 Liquid AI 把 LFM3 放上邊緣晶片，Intel OpenVINO 2026.5 預覽 GGUF
+5. Skild AI 的 FlowDPG 讓雙臂機器人組裝 AirPods 成功率從 64% 拉到 92%
+6. Anthropic 禁止用 Claude 做密碼分析，後量子遷移該提早排程
+7. Hawley 提出 AI 資料中心暫停 1 年法案，共和黨首見
+8. Meta 推出低成本模型 Muse Ember 1.1，主打大模型規劃、小模型執行</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-10.mp3" length="6201261" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:12:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/9 AI新聞｜Qwen4參數可放SSD本地跑</title>
       <description>酷馬和春嬌帶你聽 12/9（週三）最重要的 8 則 AI 新聞。
