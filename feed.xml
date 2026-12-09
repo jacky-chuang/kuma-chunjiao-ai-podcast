@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Tue, 08 Dec 2026 07:44:06 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:00:26 +0800</lastBuildDate>
+    <item>
+      <title>12/9 AI新聞｜Qwen4參數可放SSD本地跑</title>
+      <description>酷馬和春嬌帶你聽 12/9（週三）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 阿里 Qwen4-35B-A3B 開源，n-gram 查表可放 RAM 或 SSD，24GB 顯卡就能跑
+2. Cerence 與 Qualcomm 把生成式語音助理放進量產車，完全離線運作
+3. 美國首次起訴中國執行長轉運 Nvidia GPU，走私路線轉向歐洲
+4. 中國 12/29 起管制進階腿式機器人、關節與訓練軟體出口
+5. Microsoft 總裁呼籲國會立法，讓政府能叫停危險前沿模型
+6. OpenAI 宣稱以 AI 協助否證四維光滑 Poincaré 猜想，仍待驗證
+7. Google 推出 Nano Banana 3，支援透明背景與圖層
+8. Cohere 開源 Transcribe 2 與 450M 參數的 Nano 語音辨識模型</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/9（週三）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 阿里 Qwen4-35B-A3B 開源，n-gram 查表可放 RAM 或 SSD，24GB 顯卡就能跑
+2. Cerence 與 Qualcomm 把生成式語音助理放進量產車，完全離線運作
+3. 美國首次起訴中國執行長轉運 Nvidia GPU，走私路線轉向歐洲
+4. 中國 12/29 起管制進階腿式機器人、關節與訓練軟體出口
+5. Microsoft 總裁呼籲國會立法，讓政府能叫停危險前沿模型
+6. OpenAI 宣稱以 AI 協助否證四維光滑 Poincaré 猜想，仍待驗證
+7. Google 推出 Nano Banana 3，支援透明背景與圖層
+8. Cohere 開源 Transcribe 2 與 450M 參數的 Nano 語音辨識模型</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-09.mp3" length="5920365" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:12:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/8 AI新聞｜Qualcomm預告手機AI協處理器</title>
       <description>酷馬和春嬌帶你聽 12/8（週二）最重要的 8 則 AI 新聞。
