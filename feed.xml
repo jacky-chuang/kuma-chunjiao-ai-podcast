@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Thu, 10 Dec 2026 07:34:27 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:35:51 +0800</lastBuildDate>
+    <item>
+      <title>12/11 AI新聞｜NVIDIA要自己持有GPU防走私</title>
+      <description>酷馬和春嬌帶你聽 12/11（週五）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 黃仁勳向國會提出新模式，NVIDIA保留系統所有權並追蹤GPU流向，10-Q財報揭露底薪降為1美元
+2. 台積電11月營收約新台幣5619億元，年增63.5%
+3. Black Forest Labs以九位數收購蘇黎世機器人新創mimic，成立BFL Robotics
+4. Amazon在奧斯汀測試會爬樓梯的Rivr腿輪送貨機器人
+5. Cohere開源Transcribe 2與450M參數的Nano語音辨識模型
+6. Anthropic的Claude Duet結束預覽，在150多國開放
+7. 美國TRACE Act提案要求Hugging Face、GitHub追蹤特定AI模型的下載者
+8. 英國上訴法院駁回Getty上訴，認定模型權重不是侵權複本</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/11（週五）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 黃仁勳向國會提出新模式，NVIDIA保留系統所有權並追蹤GPU流向，10-Q財報揭露底薪降為1美元
+2. 台積電11月營收約新台幣5619億元，年增63.5%
+3. Black Forest Labs以九位數收購蘇黎世機器人新創mimic，成立BFL Robotics
+4. Amazon在奧斯汀測試會爬樓梯的Rivr腿輪送貨機器人
+5. Cohere開源Transcribe 2與450M參數的Nano語音辨識模型
+6. Anthropic的Claude Duet結束預覽，在150多國開放
+7. 美國TRACE Act提案要求Hugging Face、GitHub追蹤特定AI模型的下載者
+8. 英國上訴法院駁回Getty上訴，認定模型權重不是侵權複本</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-11.mp3" length="5956653" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:12:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/10 AI新聞｜聯發科混搭兩家封裝</title>
       <description>酷馬和春嬌帶你聽 12/10（週四）最重要的 8 則 AI 新聞。

@@ -8,6 +8,7 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'elevenlabs': 'IH0 L EH1 V AH0 N L AE1 B Z',
     'iphone': 'AY1 F OW2 N',
     'cvflow': 'S IY1 V IY1 F L OW2',
     'flowdpg': 'F L OW1 D IY1 P IY1 JH IY1',
