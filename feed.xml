@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Sat, 12 Dec 2026 07:28:42 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:39:53 +0800</lastBuildDate>
+    <item>
+      <title>12/13 AI新聞｜OpenAI推出GPT-6.3 Astra</title>
+      <description>酷馬和春嬌帶你聽 12/13（週日）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. OpenAI 推出 GPT-6.3 Astra，原生影音理解與可連跑 24 小時的 Persistent mode
+2. 黃仁勳赴國會作證，NVIDIA 將保留海外區域雲系統所有權，股價重挫
+3. 美眾議院否決國防法案辯論程序，三項晶片出口管制法案卡關
+4. 台積電 11 月營收年增 63.5%，AI 需求持續擠壓產能
+5. Qualcomm 開發手機專用 AI 協同處理器，預計 MWC 2027 亮相
+6. Black Forest Labs 收購 mimic robotics，成立機器人部門
+7. Spirit AI 開源具身智慧模型 Spirit v1.8，主打資料效率
+8. NVIDIA 研究：AI 生成的 CUDA kernel 有 5.9% 藏記憶體安全問題</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/13（週日）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. OpenAI 推出 GPT-6.3 Astra，原生影音理解與可連跑 24 小時的 Persistent mode
+2. 黃仁勳赴國會作證，NVIDIA 將保留海外區域雲系統所有權，股價重挫
+3. 美眾議院否決國防法案辯論程序，三項晶片出口管制法案卡關
+4. 台積電 11 月營收年增 63.5%，AI 需求持續擠壓產能
+5. Qualcomm 開發手機專用 AI 協同處理器，預計 MWC 2027 亮相
+6. Black Forest Labs 收購 mimic robotics，成立機器人部門
+7. Spirit AI 開源具身智慧模型 Spirit v1.8，主打資料效率
+8. NVIDIA 研究：AI 生成的 CUDA kernel 有 5.9% 藏記憶體安全問題</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-13.mp3" length="5911341" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:12:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/12 AI新聞｜Anthropic調高AI風險</title>
       <description>酷馬和春嬌帶你聽 12/12（週六）最重要的 8 則 AI 新聞。
