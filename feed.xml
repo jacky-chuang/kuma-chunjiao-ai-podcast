@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Sun, 13 Dec 2026 07:39:53 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:35:32 +0800</lastBuildDate>
+    <item>
+      <title>12/14 AI新聞｜Qualcomm要做手機AI協處理器</title>
+      <description>酷馬和春嬌帶你聽 12/14（週一）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. Qualcomm 預告手機專用 AI 協同處理器，目標 2028 年手機跑千億參數模型
+2. Alibaba 開源 Qwen4-35B-A3B，MoE 架構、百萬 token 上下文、Apache 2.0
+3. 台積電 11 月營收 5619 億元，年增 63.5%，前 11 月已超越歷年全年
+4. Baidu GitHub 刪文疑露 6144 顆 B300 級 GPU 訓練 ERNIE
+5. AMD MOAT 用 AI agent 把 127 個 CUDA 專案移植到 ROCm
+6. Swiss Re 研究：Waymo 2.2 億英里，傷害理賠少 95%
+7. OpenAI 發表 GPT-6.3 Astra，支援 24 小時持續推理模式
+8. Microsoft 要求美國國會 2027 上半年通過 AI 安全法</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/14（週一）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. Qualcomm 預告手機專用 AI 協同處理器，目標 2028 年手機跑千億參數模型
+2. Alibaba 開源 Qwen4-35B-A3B，MoE 架構、百萬 token 上下文、Apache 2.0
+3. 台積電 11 月營收 5619 億元，年增 63.5%，前 11 月已超越歷年全年
+4. Baidu GitHub 刪文疑露 6144 顆 B300 級 GPU 訓練 ERNIE
+5. AMD MOAT 用 AI agent 把 127 個 CUDA 專案移植到 ROCm
+6. Swiss Re 研究：Waymo 2.2 億英里，傷害理賠少 95%
+7. OpenAI 發表 GPT-6.3 Astra，支援 24 小時持續推理模式
+8. Microsoft 要求美國國會 2027 上半年通過 AI 安全法</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-14.mp3" length="6349869" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:13:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/13 AI新聞｜OpenAI推出GPT-6.3 Astra</title>
       <description>酷馬和春嬌帶你聽 12/13（週日）最重要的 8 則 AI 新聞。
