@@ -8,6 +8,11 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'abc': 'EY1 B IY1 S IY1',
+    'livecodebench': 'L AY1 V K OW1 D B EH1 N CH',
+    'nanbeige': 'N AA1 N B EY1 JH',
+    'robolab': 'R OW1 B OW0 L AE2 B',
+    'nanolize': 'N AE1 N OW0 L AY2 Z',
     'xiaomi': 'SH AW1 M IY0',
     'paddlepaddle': 'P AE1 D AH0 L P AE1 D AH0 L',
     'tornadovm': 'T AO0 R N EY1 D OW0 V IY1 EH1 M',

@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Mon, 14 Dec 2026 07:35:32 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:34:50 +0800</lastBuildDate>
+    <item>
+      <title>12/15 AI新聞｜Baidu疑似B300叢集曝光</title>
+      <description>酷馬和春嬌帶你聽 12/15（週二）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. Baidu 的 GitHub 紀錄疑似透露 6144 張 B300 等級 GPU 訓練叢集
+2. BOSS直聘開源 Nanbeige4.3 3B 小模型，自報 SWE-bench Pro 67.85
+3. Black Forest Labs 收購瑞士機器手新創 mimic robotics
+4. 安徽馬鞍山真實場景機器人比賽，人形機器人從表演走向產線
+5. OpenAI 推出 GPT-6.3 Astra，可連續工作數小時的 persistent mode
+6. NVIDIA 與 Song Han 團隊的 Nanolize，讓 agent 把程式碼瘦身近半
+7. Trump 簽署 NSPM-19，要求聯邦機關用 AI 強化資安
+8. OpenAI 公開 12 份手稿，宣稱證明擴展黎曼猜想與 abc 猜想</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/15（週二）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. Baidu 的 GitHub 紀錄疑似透露 6144 張 B300 等級 GPU 訓練叢集
+2. BOSS直聘開源 Nanbeige4.3 3B 小模型，自報 SWE-bench Pro 67.85
+3. Black Forest Labs 收購瑞士機器手新創 mimic robotics
+4. 安徽馬鞍山真實場景機器人比賽，人形機器人從表演走向產線
+5. OpenAI 推出 GPT-6.3 Astra，可連續工作數小時的 persistent mode
+6. NVIDIA 與 Song Han 團隊的 Nanolize，讓 agent 把程式碼瘦身近半
+7. Trump 簽署 NSPM-19，要求聯邦機關用 AI 強化資安
+8. OpenAI 公開 12 份手稿，宣稱證明擴展黎曼猜想與 abc 猜想</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-15.mp3" length="6257901" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:13:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/14 AI新聞｜Qualcomm要做手機AI協處理器</title>
       <description>酷馬和春嬌帶你聽 12/14（週一）最重要的 8 則 AI 新聞。
