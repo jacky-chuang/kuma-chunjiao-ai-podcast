@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Tue, 15 Dec 2026 07:34:50 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:43:16 +0800</lastBuildDate>
+    <item>
+      <title>12/16 AI新聞｜NVIDIA暫停對中出貨</title>
+      <description>酷馬和春嬌帶你聽 12/16（週三）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. NVIDIA 傳暫停對中出貨合規 AI 晶片，RTX Pro 5500 逾 350 億美元訂單喊停
+2. 郭明錤：OpenAI 首款裝置延到 2027 Q2 量產，傳採客製 Dimensity 9600 雙 NPU
+3. ABB 推出 OmniCore RobotDriver，開放 C++、Python、ROS 2 控制與動作資料收集
+4. NVIDIA 發布 8B 開放權重決策模型 Nemotron 3.5 Decision
+5. DeepSeek V4.1 Flash 1214 開源，平行工具呼叫大幅提升 agent 表現
+6. OpenAI Skydive 即時操作 Mac，Google 同步推 Gemini agent 與 Gemini 4 Live
+7. 英國 CMA 要求 Meta 調查期間讓對手 AI agent 留在 WhatsApp
+8. Altman 與 Brockman 赴華府，推動成立聯邦 AI 監管機構</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/16（週三）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. NVIDIA 傳暫停對中出貨合規 AI 晶片，RTX Pro 5500 逾 350 億美元訂單喊停
+2. 郭明錤：OpenAI 首款裝置延到 2027 Q2 量產，傳採客製 Dimensity 9600 雙 NPU
+3. ABB 推出 OmniCore RobotDriver，開放 C++、Python、ROS 2 控制與動作資料收集
+4. NVIDIA 發布 8B 開放權重決策模型 Nemotron 3.5 Decision
+5. DeepSeek V4.1 Flash 1214 開源，平行工具呼叫大幅提升 agent 表現
+6. OpenAI Skydive 即時操作 Mac，Google 同步推 Gemini agent 與 Gemini 4 Live
+7. 英國 CMA 要求 Meta 調查期間讓對手 AI agent 留在 WhatsApp
+8. Altman 與 Brockman 赴華府，推動成立聯邦 AI 監管機構</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-16.mp3" length="5592429" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:11:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/15 AI新聞｜Baidu疑似B300叢集曝光</title>
       <description>酷馬和春嬌帶你聽 12/15（週二）最重要的 8 則 AI 新聞。

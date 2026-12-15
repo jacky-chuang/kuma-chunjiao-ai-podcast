@@ -8,6 +8,13 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'bytedance': 'B AY1 T D AE2 N S',
+    'gmail': 'JH IY1 M EY2 L',
+    'whatsapp': 'W AH1 T S AE2 P',
+    'osworld': 'OW1 EH1 S W ER2 L D',
+    'omnicore': 'AA1 M N IY0 K AO2 R',
+    'robotdriver': 'R OW1 B AA2 T D R AY2 V ER0',
+    'alibaba': 'AE1 L IY0 B AA2 B AH0',
     'abc': 'EY1 B IY1 S IY1',
     'livecodebench': 'L AY1 V K OW1 D B EH1 N CH',
     'nanbeige': 'N AA1 N B EY1 JH',
