@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Wed, 16 Dec 2026 07:43:16 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:31:23 +0800</lastBuildDate>
+    <item>
+      <title>12/17 AI新聞｜NVIDIA暫停部分對中出貨</title>
+      <description>酷馬和春嬌帶你聽 12/17（週四）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. NVIDIA傳暫停L20、RTX Pro系列等晶片對中國出貨，PLA採購調查同步曝光
+2. MediaTek傳為Google TPU v10導入CoWoS結合Intel EMIB的混合封裝
+3. Agility Robotics公布Digit 5進度，採NVIDIA IGX Thor，訂單逾3億美元
+4. Pudu Robotics將在CES 2027發表人形機器人D9與D7
+5. NVIDIA開源8B決策模型Nemotron 3.5 Decision，中位延遲18毫秒
+6. OpenAI推出語音操控Mac的Skydive，Gemini電腦操作開放免費
+7. Anthropic經濟指數：AI推升生產力但薪資未漲，內部代理人達4.3萬個
+8. 美國眾議院民主黨公布10大支柱AI權利法案框架</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/17（週四）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. NVIDIA傳暫停L20、RTX Pro系列等晶片對中國出貨，PLA採購調查同步曝光
+2. MediaTek傳為Google TPU v10導入CoWoS結合Intel EMIB的混合封裝
+3. Agility Robotics公布Digit 5進度，採NVIDIA IGX Thor，訂單逾3億美元
+4. Pudu Robotics將在CES 2027發表人形機器人D9與D7
+5. NVIDIA開源8B決策模型Nemotron 3.5 Decision，中位延遲18毫秒
+6. OpenAI推出語音操控Mac的Skydive，Gemini電腦操作開放免費
+7. Anthropic經濟指數：AI推升生產力但薪資未漲，內部代理人達4.3萬個
+8. 美國眾議院民主黨公布10大支柱AI權利法案框架</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-17.mp3" length="6591021" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:13:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/16 AI新聞｜NVIDIA暫停對中出貨</title>
       <description>酷馬和春嬌帶你聽 12/16（週三）最重要的 8 則 AI 新聞。

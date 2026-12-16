@@ -90,6 +90,8 @@ OVERRIDE = {
     'hetzner': 'HH EH1 T S N ER0',
     'jony': 'JH OW1 N IY0',
     'ive': 'AY1 V',
+    'pudu': 'P UW1 D UW0',
+    'nyobolt': 'N AY1 OW0 B OW2 L T',
 }
 
 SPELL = {'gguf', 'soc', 'cpp', 'npu', 'gpu', 'llm', 'vlm', 'vla', 'sdk', 'bsp'}  # always spell out
