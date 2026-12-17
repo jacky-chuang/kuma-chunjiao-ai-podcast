@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Thu, 17 Dec 2026 07:31:23 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:37:52 +0800</lastBuildDate>
+    <item>
+      <title>12/18 AI新聞｜NVIDIA暫停對中出貨</title>
+      <description>酷馬和春嬌帶你聽 12/18（週五）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. NVIDIA 暫停部分 AI 晶片對中國出貨，RTX Pro 5500 計畫取消
+2. OpenAI 與 Broadcom 的 Jalapeno 晶片，每瓦吞吐量最高達 Vera Rubin 的 17.1 倍
+3. TSMC 砸約 226 億美元在德州蓋 2 奈米晶圓廠
+4. 機器人基礎模型公司 Physical Intelligence 募資逾 15 億美元，估值 206 億美元
+5. Loyal 6GB 用 ternary 量化把 Qwen 3.8 27B 壓到 6.16GB
+6. DeepSeek V4.1 Flash 更新，強化 agent 與電腦操作能力
+7. Google 推出資安模型 Gemini Titanium，在 Chrome 找出 140 個未知漏洞
+8. 美國 4 州聯合控告多家 AI 公司，要求獨立安全監督</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/18（週五）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. NVIDIA 暫停部分 AI 晶片對中國出貨，RTX Pro 5500 計畫取消
+2. OpenAI 與 Broadcom 的 Jalapeno 晶片，每瓦吞吐量最高達 Vera Rubin 的 17.1 倍
+3. TSMC 砸約 226 億美元在德州蓋 2 奈米晶圓廠
+4. 機器人基礎模型公司 Physical Intelligence 募資逾 15 億美元，估值 206 億美元
+5. Loyal 6GB 用 ternary 量化把 Qwen 3.8 27B 壓到 6.16GB
+6. DeepSeek V4.1 Flash 更新，強化 agent 與電腦操作能力
+7. Google 推出資安模型 Gemini Titanium，在 Chrome 找出 140 個未知漏洞
+8. 美國 4 州聯合控告多家 AI 公司，要求獨立安全監督</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-18.mp3" length="5965869" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:12:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/17 AI新聞｜NVIDIA暫停部分對中出貨</title>
       <description>酷馬和春嬌帶你聽 12/17（週四）最重要的 8 則 AI 新聞。
