@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Fri, 18 Dec 2026 07:37:52 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:39:50 +0800</lastBuildDate>
+    <item>
+      <title>12/19 AI新聞｜NVIDIA醜聞燒到商務部長</title>
+      <description>酷馬和春嬌帶你聽 12/19（週六）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 商務部長 Lutnick 參院聽證，NVIDIA 與 Megaspeed 晶片轉運案延燒
+2. Physical Intelligence 發表 Pi 1，機器人連續任務拉長到近 7 分鐘
+3. Mistral 與 NVIDIA 推出 Mistral 5 Nano 與 Flash 開源權重預覽
+4. Google EmbeddingGemma for Biomedicine，小於 200MB 可離線跑
+5. Apple 與 Micron 85 億美元記憶體大單，中國大廠縮減韓系採購
+6. 語音介面大戰：Meta Muse Realtime Voice、Claude Quick Write
+7. Anthropic 推出 Claude Conjectures，最高 1 億美元資助驗證
+8. 美國四州提告要求暫停先進 AI 模型開發</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/19（週六）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 商務部長 Lutnick 參院聽證，NVIDIA 與 Megaspeed 晶片轉運案延燒
+2. Physical Intelligence 發表 Pi 1，機器人連續任務拉長到近 7 分鐘
+3. Mistral 與 NVIDIA 推出 Mistral 5 Nano 與 Flash 開源權重預覽
+4. Google EmbeddingGemma for Biomedicine，小於 200MB 可離線跑
+5. Apple 與 Micron 85 億美元記憶體大單，中國大廠縮減韓系採購
+6. 語音介面大戰：Meta Muse Realtime Voice、Claude Quick Write
+7. Anthropic 推出 Claude Conjectures，最高 1 億美元資助驗證
+8. 美國四州提告要求暫停先進 AI 模型開發</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-19.mp3" length="6027693" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:12:33</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/18 AI新聞｜NVIDIA暫停對中出貨</title>
       <description>酷馬和春嬌帶你聽 12/18（週五）最重要的 8 則 AI 新聞。
