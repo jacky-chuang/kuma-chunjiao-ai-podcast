@@ -8,6 +8,8 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'tianyi': 'T Y EH1 N IY1',
+    'noetra': 'N OW0 EH1 T R AH0',
     'embeddinggemma': 'EH0 M B EH1 D IH0 NG JH EH1 M AH0',
     'medsiglip': 'M EH1 D S IH1 G L IH0 P',
     'bytedance': 'B AY1 T D AE2 N S',

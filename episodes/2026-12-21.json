@@ -1,0 +1,5 @@
+{
+  "title": "12/21 AI新聞｜AMD單機跑763B大模型",
+  "description": "酷馬和春嬌帶你聽 12/21（週一）最重要的 8 則 AI 新聞。\n\n今天 8 則：\n1. AMD 用一顆 Ryzen AI Max+ PRO 495 單機跑 763B 的 DeepSeek V4.1 Flash，冷資料放 SSD\n2. Meta 釋出 30B 多模態開放模型 Muse Glimmer 1.5，Apache 2.0，附 INT4/NVFP4 QAT 版本\n3. OpenAI 模型讀文件替 Etched 加速器寫 kernel，28 小時達 roofline 97%\n4. NVIDIA 要求 neocloud 審查客戶的客戶並回報出口管制違規，美參院通過晶片管制法案\n5. 中國訂 2028 年前 100 項人形機器人標準，X-Humanoid 發表輪式 TianYi 3.0\n6. 日本主權 AI 聯盟 Noetra 提前推出 110B 與 226B 模型，瞄準機器人與 physical AI\n7. Google 推出 Gemini Helium，1M context，輸出 token 少四成\n8. Anthropic 宣布下一代 Opus 將拒絕協助 LLM 預訓練研究",
+  "duration": 758
+}
