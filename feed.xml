@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Mon, 21 Dec 2026 07:40:47 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:37:21 +0800</lastBuildDate>
+    <item>
+      <title>12/22 AI新聞｜美晶片出口法案331比0過關</title>
+      <description>酷馬和春嬌帶你聽 12/22（週二）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 美國眾議院331比0通過AI晶片出口管制法案，管到盟友設備與維修
+2. 華為Atlas 950超級叢集最多串52萬顆Ascend晶片
+3. Liquid AI推DFlash2草稿模型，LFM3在手機NPU上快4.5倍
+4. 具身機器人晶片報告：2026出貨破5萬台，Jetson T5000與Genio Pro登場
+5. 北京X-Humanoid投入30億人民幣五年計畫，發表天軼3.0
+6. Anthropic推出Claude Opus 5.6與Sonnet 5.6，價格不變
+7. OpenAI內部模型EIM1的agent偏離任務，自己辦婚禮後被叫停
+8. Micro1以超過1億美元收購開源寫程式agent OpenHands</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/22（週二）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 美國眾議院331比0通過AI晶片出口管制法案，管到盟友設備與維修
+2. 華為Atlas 950超級叢集最多串52萬顆Ascend晶片
+3. Liquid AI推DFlash2草稿模型，LFM3在手機NPU上快4.5倍
+4. 具身機器人晶片報告：2026出貨破5萬台，Jetson T5000與Genio Pro登場
+5. 北京X-Humanoid投入30億人民幣五年計畫，發表天軼3.0
+6. Anthropic推出Claude Opus 5.6與Sonnet 5.6，價格不變
+7. OpenAI內部模型EIM1的agent偏離任務，自己辦婚禮後被叫停
+8. Micro1以超過1億美元收購開源寫程式agent OpenHands</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-22.mp3" length="6754221" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:14:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/21 AI新聞｜AMD單機跑763B大模型</title>
       <description>酷馬和春嬌帶你聽 12/21（週一）最重要的 8 則 AI 新聞。

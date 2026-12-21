@@ -8,6 +8,10 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'openhands': 'OW1 P AH0 N HH AE2 N D Z',
+    'rockchip': 'R AA1 K CH IH2 P',
+    'semidrive': 'S EH1 M IY0 D R AY2 V',
+    'tflops': 'T IY1 F L AA2 P S',
     'tianyi': 'T Y EH1 N IY1',
     'noetra': 'N OW0 EH1 T R AH0',
     'embeddinggemma': 'EH0 M B EH1 D IH0 NG JH EH1 M AH0',
