@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Tue, 22 Dec 2026 07:37:21 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:35:18 +0800</lastBuildDate>
+    <item>
+      <title>12/23 AI新聞｜美國晶片管制擴及雲端</title>
+      <description>酷馬和春嬌帶你聽 12/23（週三）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 美國眾議院 331 比 0 通過 AI 晶片出口管制，管到雲端算力，NVIDIA、台積電股價應聲下跌
+2. 聯發科與神盾投資美國 chiplet 新創 TYLsemi，主打標準化 I/O 與電源小晶片
+3. 具身智慧主控晶片報告：機器人出貨衝 5 萬台，算力需求往 1000 TOPS 走
+4. 北京人形機器人創新中心砸 30 億人民幣推 5 年具身智慧計畫
+5. 端側小模型新創 Desert Ant Labs 拿下 2100 萬歐元種子輪，支援 Core ML 與 LiteRT
+6. Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，價格不變
+7. OpenAI 推出 Voyager 夥伴計畫，搶先開放未公開模型 GPT-Ada
+8. Moonshot 推出百萬 token 上下文的 Kimi K3.2 Flash</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/23（週三）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 美國眾議院 331 比 0 通過 AI 晶片出口管制，管到雲端算力，NVIDIA、台積電股價應聲下跌
+2. 聯發科與神盾投資美國 chiplet 新創 TYLsemi，主打標準化 I/O 與電源小晶片
+3. 具身智慧主控晶片報告：機器人出貨衝 5 萬台，算力需求往 1000 TOPS 走
+4. 北京人形機器人創新中心砸 30 億人民幣推 5 年具身智慧計畫
+5. 端側小模型新創 Desert Ant Labs 拿下 2100 萬歐元種子輪，支援 Core ML 與 LiteRT
+6. Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，價格不變
+7. OpenAI 推出 Voyager 夥伴計畫，搶先開放未公開模型 GPT-Ada
+8. Moonshot 推出百萬 token 上下文的 Kimi K3.2 Flash</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-23.mp3" length="7756269" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:16:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/22 AI新聞｜美晶片出口法案331比0過關</title>
       <description>酷馬和春嬌帶你聽 12/22（週二）最重要的 8 則 AI 新聞。

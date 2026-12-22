@@ -8,6 +8,13 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'ualink': 'Y UW1 EY1 L IH1 NG K',
+    'pcie': 'P IY1 S IY1 AY1 IY1',
+    'javascript': 'JH AA1 V AH0 S K R IH2 P T',
+    'webassembly': 'W EH1 B AH0 S EH1 M B L IY0',
+    'lerobot': 'L EH1 R OW1 B AA0 T',
+    'robodojo': 'R OW1 B OW0 D OW1 JH OW0',
+    'tylsemi': 'T AY1 L S EH1 M IY0',
     'openhands': 'OW1 P AH0 N HH AE2 N D Z',
     'rockchip': 'R AA1 K CH IH2 P',
     'semidrive': 'S EH1 M IY0 D R AY2 V',
