@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Wed, 23 Dec 2026 07:35:18 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:35:32 +0800</lastBuildDate>
+    <item>
+      <title>12/24 AI新聞｜晶片出口管制法案331:0過關</title>
+      <description>酷馬和春嬌帶你聽 12/24（週四）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 美國眾院 331:0 通過晶片出口管制現代化法案，晶片股重挫
+2. 黃仁勳：對可疑買家改為保留晶片所有權、只租不賣
+3. Intel 新 AI 晶片 Crescent Island 拿到中國大廠 200 萬顆購買承諾
+4. Desert Ant Labs 募得 2250 萬美元，主攻手機筆電端小模型
+5. Figure 開設 The Loop，400 台人形機器人每 5 分鐘共同學洗碗
+6. 北京人形機器人創新中心 5 年投入 30 億人民幣推具身智慧
+7. OpenAI 發表 GPT-Ada，能設計晶片，僅透過 Voyager 計畫開放
+8. Sam Altman 呼籲成立專管前沿 AI 安全的聯邦機構</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/24（週四）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 美國眾院 331:0 通過晶片出口管制現代化法案，晶片股重挫
+2. 黃仁勳：對可疑買家改為保留晶片所有權、只租不賣
+3. Intel 新 AI 晶片 Crescent Island 拿到中國大廠 200 萬顆購買承諾
+4. Desert Ant Labs 募得 2250 萬美元，主攻手機筆電端小模型
+5. Figure 開設 The Loop，400 台人形機器人每 5 分鐘共同學洗碗
+6. 北京人形機器人創新中心 5 年投入 30 億人民幣推具身智慧
+7. OpenAI 發表 GPT-Ada，能設計晶片，僅透過 Voyager 計畫開放
+8. Sam Altman 呼籲成立專管前沿 AI 安全的聯邦機構</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-24.mp3" length="6162861" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:12:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/23 AI新聞｜美國晶片管制擴及雲端</title>
       <description>酷馬和春嬌帶你聽 12/23（週三）最重要的 8 則 AI 新聞。
