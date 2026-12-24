@@ -8,6 +8,8 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'jpmorgan': 'JH EY1 P IY1 M AO1 R G AH0 N',
+    'macbook': 'M AE1 K B UH2 K',
     'ualink': 'Y UW1 EY1 L IH1 NG K',
     'pcie': 'P IY1 S IY1 AY1 IY1',
     'javascript': 'JH AA1 V AH0 S K R IH2 P T',
