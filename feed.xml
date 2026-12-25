@@ -16,7 +16,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Fri, 25 Dec 2026 07:39:08 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:36:50 +0800</lastBuildDate>
+    <item>
+      <title>12/26 AI新聞｜美國晶片出口新法過關</title>
+      <description>酷馬和春嬌帶你聽 12/26（週六）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 美國國會一致通過晶片出口管制新法，川普表態會簽，中國揚言反制
+2. Samsung、SK Hynix 把記憶體長約拉到 7 年，終端裝置恐面臨缺貨漲價
+3. Epoch AI：筆電跑得動的開源小模型，平均只落後前沿模型 11.2 個月
+4. Ampixa Labs 把 8979 參數的語音模型塞進一個 QR code，ESP32 也能跑
+5. Figure AI 讓 400 台人形機器人 24 小時練洗碗，用機隊學習加 OTA 更新
+6. 騰訊釋出 Hy4.1 Flash 開放權重，220B MoE、每 token 只啟用 12B
+7. 荷蘭法院下令 Meta AI 眼鏡立即停售，也禁止用荷蘭人錄影訓練 AI
+8. 日本內閣通過 160 兆日圓五年成長戰略，重押半導體與 physical AI</description>
+      <itunes:summary>酷馬和春嬌帶你聽 12/26（週六）最重要的 8 則 AI 新聞。
+
+今天 8 則：
+1. 美國國會一致通過晶片出口管制新法，川普表態會簽，中國揚言反制
+2. Samsung、SK Hynix 把記憶體長約拉到 7 年，終端裝置恐面臨缺貨漲價
+3. Epoch AI：筆電跑得動的開源小模型，平均只落後前沿模型 11.2 個月
+4. Ampixa Labs 把 8979 參數的語音模型塞進一個 QR code，ESP32 也能跑
+5. Figure AI 讓 400 台人形機器人 24 小時練洗碗，用機隊學習加 OTA 更新
+6. 騰訊釋出 Hy4.1 Flash 開放權重，220B MoE、每 token 只啟用 12B
+7. 荷蘭法院下令 Meta AI 眼鏡立即停售，也禁止用荷蘭人錄影訓練 AI
+8. 日本內閣通過 160 兆日圓五年成長戰略，重押半導體與 physical AI</itunes:summary>
+      <enclosure url="https://jacky-chuang.github.io/kuma-chunjiao-ai-podcast/episodes/2026-12-26.mp3" length="5785965" type="audio/mpeg"/>
+      <guid isPermaLink="false">kuma-chunjiao-ai-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:50:00 +0800</pubDate>
+      <itunes:duration>00:12:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/25 AI新聞｜400台機器人車隊學洗碗</title>
       <description>酷馬和春嬌帶你聽 12/25（週五）最重要的 8 則 AI 新聞。

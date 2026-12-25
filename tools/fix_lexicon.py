@@ -8,6 +8,9 @@ LEX = 'vits-melo-tts-zh_en/lexicon.txt'
 
 # Hand-tuned brand/tech names (ARPAbet, stress 0/1/2)
 OVERRIDE = {
+    'agentic': 'AH0 JH EH1 N T IH0 K',
+    'sanotts': 'S AA1 N OW0 T IY1 T IY1 EH1 S',
+    'tinyml': 'T AY1 N IY0 EH1 M EH1 L',
     'jpmorgan': 'JH EY1 P IY1 M AO1 R G AH0 N',
     'macbook': 'M AE1 K B UH2 K',
     'ualink': 'Y UW1 EY1 L IH1 NG K',
